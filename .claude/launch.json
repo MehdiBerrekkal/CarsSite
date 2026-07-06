@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "car-review-blog",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "5757"],
+      "port": 5757,
+      "autoPort": false
+    }
+  ]
+}

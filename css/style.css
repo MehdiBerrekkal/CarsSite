@@ -1,0 +1,232 @@
+:root {
+  --bg: #0f1115;
+  --surface: #171a21;
+  --surface-2: #1f232c;
+  --border: #2a2f3a;
+  --text: #e8eaed;
+  --text-muted: #9aa1ac;
+  --accent: #ff6b35;
+  --accent-2: #4d9de0;
+  --radius: 10px;
+  --max-width: 1080px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a { color: var(--accent-2); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+img { max-width: 100%; display: block; }
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header.site-header {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.5px;
+}
+.logo span { color: var(--accent); }
+
+nav.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+nav.main-nav a {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 15px;
+}
+nav.main-nav a:hover { color: var(--text); text-decoration: none; }
+
+.hero {
+  padding: 56px 0 32px;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin: 0 0 12px;
+  letter-spacing: -1px;
+}
+
+.hero p {
+  color: var(--text-muted);
+  font-size: 18px;
+  max-width: 640px;
+  margin: 0;
+}
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 40px 0;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.card:hover { transform: translateY(-3px); border-color: var(--accent); }
+
+.card .thumb {
+  height: 150px;
+  background: linear-gradient(135deg, var(--surface-2), var(--bg));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card .card-body { padding: 18px 20px 22px; flex: 1; display: flex; flex-direction: column; }
+
+.card .tag {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.card h3 {
+  font-size: 19px;
+  margin: 0 0 10px;
+  color: var(--text);
+}
+
+.card p {
+  color: var(--text-muted);
+  font-size: 14.5px;
+  margin: 0 0 16px;
+  flex: 1;
+}
+
+.card .read-more {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+article.post {
+  padding: 48px 0 80px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+article.post .tag {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--accent);
+}
+
+article.post h1 {
+  font-size: 36px;
+  margin: 10px 0 6px;
+  letter-spacing: -0.5px;
+}
+
+article.post .meta {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+article.post h2 {
+  font-size: 24px;
+  margin-top: 40px;
+}
+
+article.post p, article.post li {
+  font-size: 17px;
+  color: #d5d8dd;
+}
+
+article.post ul, article.post ol { padding-left: 22px; }
+
+.ad-slot {
+  margin: 32px 0;
+  padding: 14px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+footer.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 0;
+  margin-top: 40px;
+}
+
+footer.site-footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+footer.site-footer p { color: var(--text-muted); font-size: 13.5px; margin: 0; }
+
+footer.site-footer .footer-links { display: flex; gap: 18px; }
+footer.site-footer .footer-links a { font-size: 13.5px; color: var(--text-muted); }
+
+.static-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 0 80px;
+}
+.static-page h1 { font-size: 32px; }
+
+@media (max-width: 640px) {
+  nav.main-nav ul { gap: 14px; }
+  nav.main-nav a { font-size: 13px; }
+  .hero h1 { font-size: 30px; }
+  article.post h1 { font-size: 27px; }
+}

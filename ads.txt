@@ -1,0 +1,4 @@
+# Once you're approved for Google AdSense, replace this file's contents with
+# the exact snippet shown in your AdSense account under Sites > ads.txt.
+# It looks like:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
